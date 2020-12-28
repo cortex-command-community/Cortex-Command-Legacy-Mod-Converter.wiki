@@ -1,4 +1,4 @@
-Let's say you've converted your old mod, but CCCP still crashes.
+Let's say you've converted your old mod but CCCP still crashes.
 
 ![Alt Text](https://i.imgur.com/WXZ09s2.png)
 
