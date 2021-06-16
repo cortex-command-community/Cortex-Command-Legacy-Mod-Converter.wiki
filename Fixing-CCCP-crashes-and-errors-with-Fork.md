@@ -2,19 +2,17 @@
 Feel free to ask MyNameIsTrez for any kind of help in the CCCP Discord server.
 
 
-
-
-
-![image](https://user-images.githubusercontent.com/32989873/122266520-2b533d80-ceda-11eb-94f2-b7dfffbbd6a6.png)
-![image](https://user-images.githubusercontent.com/32989873/122266562-35753c00-ceda-11eb-8bd0-2833003ab76c.png)
-
-
 # Intro
 So let's say CCCP gives you this error:
 
 ![image](https://user-images.githubusercontent.com/32989873/122247185-7748b700-cec7-11eb-8483-accefa3da47b.png)
 
 To figure out how to fix this error, you'll have to download [Fork](https://git-fork.com/) - it's like GitHub Desktop and allows searching across all commits.
+
+
+If you don't want to be blinded by light mode Fork, click Window -> Switch Theme.
+
+![image](https://user-images.githubusercontent.com/32989873/122267231-f09dd500-ceda-11eb-9844-512863d5f128.png)
 
 
 Clone the data repository. The data repository contains the images, INI, lua, etc, while the source repository contains the C++ code.
@@ -46,9 +44,18 @@ Enter whatever you want to search for in the search field and hit the Enter key 
 
 So as an example, `browncoat` doesn't work, while `Browncoat` does work. This is because the faction is called `Browncoats` with a capital `B`, not `b`.
 
+
+Once you've pressed the Enter key, a few results should show up.
+
+![image](https://user-images.githubusercontent.com/32989873/122268575-82f2a880-cedc-11eb-923c-0f3c0625ccc9.png)
+
+Press one of the INI/Lua files that show up in the results.
+
 ![image](https://user-images.githubusercontent.com/32989873/122266458-1aa2c780-ceda-11eb-9152-31a691ab71dd.png)
 
 
-If you don't want to be blinded by light mode Fork, click Window -> Switch Theme.
+Click on th
 
-![image](https://user-images.githubusercontent.com/32989873/122267231-f09dd500-ceda-11eb-9844-512863d5f128.png)
+![image](https://user-images.githubusercontent.com/32989873/122268211-1677a980-cedc-11eb-8914-88265090090a.png)
+![image](https://user-images.githubusercontent.com/32989873/122268281-2abba680-cedc-11eb-8d8b-8ca08acc33de.png)
+![image](https://user-images.githubusercontent.com/32989873/122268383-4921a200-cedc-11eb-8751-497de899e233.png)
