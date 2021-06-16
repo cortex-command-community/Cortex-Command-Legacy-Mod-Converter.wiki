@@ -28,7 +28,7 @@ Press this search icon that's found on the left side of this program. You'll hav
 ![image](https://user-images.githubusercontent.com/32989873/122247287-87f92d00-cec7-11eb-8517-9f14734a98e9.png)
 
 
-On the right side of the screen change the default Commit Messages setting to File Changes.
+On the right side of the screen change the default Commit Message setting to Diff Content.
 
 You'll have to do this every time you open Fork.
 
@@ -36,6 +36,10 @@ You'll have to do this every time you open Fork.
 
 
 Enter whatever you want to search for in the search field and hit the Enter key on your keyboard to search across all commits.
+
+**Note that this program won't find what you're looking for if you don't use the exact right capitalization!**
+
+So `browncoat` doesn't work, while `Browncoat` does work, because the faction is called `Browncoats` with a capital `B`.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247317-8cbde100-cec7-11eb-908f-0842aa5455a9.png)
 
