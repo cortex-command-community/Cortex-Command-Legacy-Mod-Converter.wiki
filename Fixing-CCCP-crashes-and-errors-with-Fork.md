@@ -23,14 +23,14 @@ https://github.com/cortex-command-community/Cortex-Command-Community-Project-Dat
 ![image](https://user-images.githubusercontent.com/32989873/122247259-83cd0f80-cec7-11eb-8a1f-ac11bdd43580.png)
 
 
-Press search.
+Press this search icon that's found on the left side of this program. You'll have to do this every time you reopen Fork.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247287-87f92d00-cec7-11eb-8517-9f14734a98e9.png)
 
 
 On the right side of the screen change the default Commit Messages setting to File Changes.
 
-You'll have to do this every time you open SourceTree, unfortunately.
+You'll have to do this every time you open Fork.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247364-947d8580-cec7-11eb-8dd0-3d6d8b8f0dd8.png)
 
@@ -40,7 +40,7 @@ Enter whatever you want to search for in the search field and hit the Enter key 
 ![image](https://user-images.githubusercontent.com/32989873/122247317-8cbde100-cec7-11eb-908f-0842aa5455a9.png)
 
 
-So the one problem with SourceTree is that when you type a thing to look for it doesn't only show you the file containing that thing, it shows you all changed files in that same commit too
+So the one problem with Fork is that when you type a thing to look for it doesn't only show you the file containing that thing, it shows you all changed files in that same commit too
 
 ![image](https://user-images.githubusercontent.com/32989873/122247434-9e9f8400-cec7-11eb-96bb-34cee05a166e.png)
 
@@ -49,7 +49,7 @@ If you have a really long list of files and you're overwhelmed, take a step back
 ![image](https://user-images.githubusercontent.com/32989873/122247206-7c0d6b00-cec7-11eb-95ec-5cfdbc617257.png)
 
 
-If you don't want to be blinded by light mode SourceTree, click Tools -> Options and set the Theme to Dark.
+If you don't want to be blinded by light mode Fork, click Tools -> Options and set the Theme to Dark.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247462-a52dfb80-cec7-11eb-9fbb-72a25ed063e6.png)
 
