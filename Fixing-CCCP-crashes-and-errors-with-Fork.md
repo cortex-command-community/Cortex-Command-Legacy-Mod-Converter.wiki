@@ -60,6 +60,6 @@ Click on some piece of the INI/Lua code that has now appeared at the bottom of y
 
 Press `Ctrl+f` and enter whatever you wanted to search for again right here. Fork should now jump to and highlighted any mention of what you wanted to search for.
 
-In my case Fork showed me that I should add the conversion rule `"Browncoat Fuel Bomb Burst": "Browncoat Fuel Bomb Igniter",` to one of the ConversionRule JSON files. Running the converter after having added this conversion rule should've resolved that error/crash, and you just repeat this process of searching in Fork and adding a conversion rule till the converted mod doesn't have issues anymore, after which you should upload it to the CCCP mod.io page.
-
 ![image](https://user-images.githubusercontent.com/32989873/122268383-4921a200-cedc-11eb-8751-497de899e233.png)
+
+In my case Fork showed me that I should add the conversion rule `"Browncoat Fuel Bomb Burst": "Browncoat Fuel Bomb Igniter",` to one of the ConversionRule JSON files. Running the converter after having added this conversion rule should've resolved that error/crash, and you just repeat this process of searching in Fork and adding a conversion rule till the converted mod doesn't have issues anymore, after which you should upload it to the CCCP mod.io page.
