@@ -1,7 +1,12 @@
-# Disclaimer
-This page was put together in a few minutes, I'll improve it soon.
+# Help
+Feel free to ask MyNameIsTrez for any kind of help in the CCCP Discord server.
 
-Feel free to ask MyNameIsTrez for clarification in the Discord server for the time being.
+
+
+
+
+![image](https://user-images.githubusercontent.com/32989873/122266520-2b533d80-ceda-11eb-94f2-b7dfffbbd6a6.png)
+![image](https://user-images.githubusercontent.com/32989873/122266562-35753c00-ceda-11eb-8bd0-2833003ab76c.png)
 
 
 # Intro
@@ -14,25 +19,25 @@ To figure out how to fix this error, you'll have to download [Fork](https://git-
 
 Clone the data repository. The data repository contains the images, INI, lua, etc, while the source repository contains the C++ code.
 
-![image](https://user-images.githubusercontent.com/32989873/122247231-7fa0f200-cec7-11eb-927a-834c4ac27441.png)
+![image](https://user-images.githubusercontent.com/32989873/122265160-b3384800-ced8-11eb-9ed7-a6bd5863bce8.png)
 
 
-Then paste this URL in this field:
+Then paste this URL in the clone field:
 https://github.com/cortex-command-community/Cortex-Command-Community-Project-Data
 
-![image](https://user-images.githubusercontent.com/32989873/122247259-83cd0f80-cec7-11eb-8a1f-ac11bdd43580.png)
+![image](https://user-images.githubusercontent.com/32989873/122265261-cfd48000-ced8-11eb-8db0-dee7530b556e.png)
 
 
-Press this search icon that's found on the left side of this program. You'll have to do this every time you reopen Fork.
+Press this tiny search icon that's found on the left side of this program. You'll have to do this every time you reopen Fork.
 
-![image](https://user-images.githubusercontent.com/32989873/122247287-87f92d00-cec7-11eb-8517-9f14734a98e9.png)
+![image](https://user-images.githubusercontent.com/32989873/122265512-20e47400-ced9-11eb-89e6-faf06dc5a36c.png)
 
 
 On the right side of the screen change the default Commit Message setting to Diff Content.
 
 You'll have to do this every time you open Fork.
 
-![image](https://user-images.githubusercontent.com/32989873/122247364-947d8580-cec7-11eb-8dd0-3d6d8b8f0dd8.png)
+![image](https://user-images.githubusercontent.com/32989873/122265629-3f4a6f80-ced9-11eb-8392-b6dca24fa273.png)
 
 
 Enter whatever you want to search for in the search field and hit the Enter key on your keyboard to search across all commits.
@@ -41,11 +46,9 @@ Enter whatever you want to search for in the search field and hit the Enter key 
 
 So as an example, `browncoat` doesn't work, while `Browncoat` does work. This is because the faction is called `Browncoats` with a capital `B`, not `b`.
 
-![image](https://user-images.githubusercontent.com/32989873/122247317-8cbde100-cec7-11eb-908f-0842aa5455a9.png)
+![image](https://user-images.githubusercontent.com/32989873/122266458-1aa2c780-ceda-11eb-9152-31a691ab71dd.png)
 
 
-If you don't want to be blinded by light mode Fork, click Tools -> Options and set the Theme to Dark.
+If you don't want to be blinded by light mode Fork, click Window -> Switch Theme.
 
-![image](https://user-images.githubusercontent.com/32989873/122247462-a52dfb80-cec7-11eb-9fbb-72a25ed063e6.png)
-
-![image](https://user-images.githubusercontent.com/32989873/122247485-a95a1900-cec7-11eb-85b9-1fbe074203d6.png)
+![image](https://user-images.githubusercontent.com/32989873/122267231-f09dd500-ceda-11eb-9844-512863d5f128.png)
