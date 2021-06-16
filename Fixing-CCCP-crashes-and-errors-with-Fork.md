@@ -54,8 +54,10 @@ Press one of the INI/Lua files that show up in the results.
 ![image](https://user-images.githubusercontent.com/32989873/122266458-1aa2c780-ceda-11eb-9152-31a691ab71dd.png)
 
 
-Click on th
+Click on some piece of the INI/Lua code that has now appeared at the bottom of your screen.
 
 ![image](https://user-images.githubusercontent.com/32989873/122268211-1677a980-cedc-11eb-8914-88265090090a.png)
-![image](https://user-images.githubusercontent.com/32989873/122268281-2abba680-cedc-11eb-8d8b-8ca08acc33de.png)
+
+Press `Ctrl+f` and enter whatever you wanted to search for again right here. Fork should now jump to and highlighted any mention of what you wanted to search for.
+
 ![image](https://user-images.githubusercontent.com/32989873/122268383-4921a200-cedc-11eb-8751-497de899e233.png)
