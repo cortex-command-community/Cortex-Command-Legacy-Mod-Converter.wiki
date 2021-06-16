@@ -1,11 +1,15 @@
-This page was put together in a few minutes, I'll improve it soon. Feel free to ask MyNameIsTrez for clarification in the Discord server for the time being.
+# Disclaimer
+This page was put together in a few minutes, I'll improve it soon.
+
+Feel free to ask MyNameIsTrez for clarification in the Discord server for the time being.
 
 
+# Intro
 So let's say CCCP gives you this error:
 
 ![image](https://user-images.githubusercontent.com/32989873/122247185-7748b700-cec7-11eb-8483-accefa3da47b.png)
 
-First off, download [SourceTree](https://www.sourcetreeapp.com/) - it's like GitHub Desktop and allows searching across all commits.
+To figure out how to fix this error, you'll have to download [Fork](https://git-fork.com/) - it's like GitHub Desktop and allows searching across all commits.
 
 
 Clone the data repository. The data repository contains the images, INI, lua, etc, while the source repository contains the C++ code.
