@@ -45,7 +45,7 @@ If you have a really long list of files and you're overwhelmed, take a step back
 ![image](https://user-images.githubusercontent.com/32989873/122247206-7c0d6b00-cec7-11eb-95ec-5cfdbc617257.png)
 
 
-If you don't want to be blinded by light mode SourceTree, click Tools -> Options and set Theme to Dark.
+If you don't want to be blinded by light mode SourceTree, click Tools -> Options and set the Theme to Dark.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247462-a52dfb80-cec7-11eb-9fbb-72a25ed063e6.png)
 
