@@ -39,7 +39,7 @@ Enter whatever you want to search for in the search field and hit the Enter key 
 
 **Note that this program won't find what you're looking for if you don't use the exact right capitalization!**
 
-So `browncoat` doesn't work, while `Browncoat` does work, because the faction is called `Browncoats` with a capital `B`.
+So as an example, `browncoat` doesn't work, while `Browncoat` does work. This is because the faction is called `Browncoats` with a capital `B`, not `b`.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247317-8cbde100-cec7-11eb-908f-0842aa5455a9.png)
 
