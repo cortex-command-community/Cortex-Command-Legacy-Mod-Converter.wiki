@@ -44,15 +44,6 @@ So as an example, `browncoat` doesn't work, while `Browncoat` does work. This is
 ![image](https://user-images.githubusercontent.com/32989873/122247317-8cbde100-cec7-11eb-908f-0842aa5455a9.png)
 
 
-So the one problem with Fork is that when you type a thing to look for it doesn't only show you the file containing that thing, it shows you all changed files in that same commit too
-
-![image](https://user-images.githubusercontent.com/32989873/122247434-9e9f8400-cec7-11eb-96bb-34cee05a166e.png)
-
-If you have a really long list of files and you're overwhelmed, take a step back and realize that with "browncoat fuel bomb burst" you should probably look for a file with a similar name, and in this case FuelBomb.ini was indeed the relevant file:
-
-![image](https://user-images.githubusercontent.com/32989873/122247206-7c0d6b00-cec7-11eb-95ec-5cfdbc617257.png)
-
-
 If you don't want to be blinded by light mode Fork, click Tools -> Options and set the Theme to Dark.
 
 ![image](https://user-images.githubusercontent.com/32989873/122247462-a52dfb80-cec7-11eb-9fbb-72a25ed063e6.png)
