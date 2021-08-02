@@ -42,7 +42,7 @@ Enter whatever you want to search for in the search field and hit the Enter key 
 
 **Note that this program won't find what you're looking for if you don't use the exact right capitalization!**
 
-So as an example, `browncoat` doesn't work, while `Browncoat` does work. This is because the faction is called `Browncoats` with a capital `B`, not `b`.
+So as an example, `browncoat` doesn't work, while `Browncoat` does work. This is because the faction is called `Browncoats` with a capital `B`, not lowercase `b`.
 
 
 Once you've pressed the Enter key, a few results should show up.
@@ -62,4 +62,10 @@ Press `Ctrl+f` and enter whatever you wanted to search for again right here. For
 
 ![image](https://user-images.githubusercontent.com/32989873/122268383-4921a200-cedc-11eb-8751-497de899e233.png)
 
-In my case Fork showed me that I should add the conversion rule `"Browncoat Fuel Bomb Burst": "Browncoat Fuel Bomb Igniter",` to one of the ConversionRule JSON files. Running the converter after having added this conversion rule should've resolved that error/crash, and you just repeat this process of searching in Fork and adding a conversion rule till the converted mod doesn't have issues anymore, after which you should upload it to the CCCP mod.io page.
+In my case Fork shows me with the red line that `Browncoat Fuel Bomb Burst` got removed, and with the green line that it got changed to `Browncoat Fuel Bomb Igniter`.
+
+This means I should add the conversion rule `"Browncoat Fuel Bomb Burst": "Browncoat Fuel Bomb Igniter",` to one of the ConversionRule JSON files. Make sure to include the comma at the end of that line!
+
+The conversion rule JSON file you add it to doesn't matter to the program, the reason there are multiple JSON files is just for organization. Just look at what kind of rules are already in the JSON files and the JSON file names to figure out which file you should add your conversion rule to. It isn't the end of the world if you put it in the "wrong" JSON file, so don't worry about it too much.
+
+Running the converter after having added this conversion rule should've resolved that error/crash, and you just repeat this process of searching in Fork and adding a conversion rule till the converted mod doesn't have issues anymore, after which you should upload it to the CCCP mod.io page.
