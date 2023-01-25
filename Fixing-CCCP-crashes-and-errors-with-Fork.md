@@ -49,7 +49,7 @@ Once you've pressed the Enter key, a few results should show up.
 
 ![image](https://user-images.githubusercontent.com/32989873/122268575-82f2a880-cedc-11eb-923c-0f3c0625ccc9.png)
 
-Press the top INI/Lua file that shows up in the results.
+Press the top INI/Lua file that shows up in the results, since the top one is always the most recent change.
 
 ![image](https://user-images.githubusercontent.com/32989873/122266458-1aa2c780-ceda-11eb-9152-31a691ab71dd.png)
 
